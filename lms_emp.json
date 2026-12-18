@@ -1,1 +1,49 @@
-
+{
+  "employees": [
+    {
+      "employeeId": "EMP001",
+      "name": "Sayali Apte",
+      "email": "sayali@example.com",
+      "department": "IT",
+      "designation": "Senior Developer",
+      "managerId": "",
+      "status": "Active"
+    },
+    {
+      "employeeId": "EMP014",
+      "name": "Rahul Sharma",
+      "email": "rahul@example.com",
+      "department": "IT",
+      "designation": "Team Lead",
+      "managerId": "EMP001",
+      "status": "Active"
+    },
+    {
+      "employeeId": "EMP021",
+      "name": "Priya Nair",
+      "email": "priya@example.com",
+      "department": "HR",
+      "designation": "HR Executive",
+      "managerId": "EMP001",
+      "status": "Active"
+    },
+    {
+      "employeeId": "EMP027",
+      "name": "Amit Kulkarni",
+      "email": "amit@example.com",
+      "department": "IT",
+      "designation": "Junior Developer",
+      "managerId": "EMP014",
+      "status": "Active"
+    },
+    {
+      "employeeId": "EMP032",
+      "name": "Neha Joshi",
+      "email": "neha@example.com",
+      "department": "IT",
+      "designation": "Associate Developer",
+      "managerId": "EMP014",
+      "status": "Active"
+    }
+  ]
+}
